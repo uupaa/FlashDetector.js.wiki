@@ -20,12 +20,16 @@ new FlashReady(**options**) は インスタンスを生成して返します。
 | options      | default value |                    |
 |--------------|---------------|--------------------|
 | id:String    | "external" + Date.now() | Flash のコンテナとなる Object の ID( `<object id="...">` ) を指定します |
-| swf:URLString | "./FlashReady.swf"  | 判別用の swf のパスを指定します |
+| swf:URLString | "./FlashReady.swf"  | 判別に使用する swf のパスを指定します |
 | timeout:Number | 1000               | 判別処理のタイムアウト時間を ms で指定します |
 | callback:Function | null            | 判別完了または判別失敗(タイムアウト)でコールバックする関数を指定します |
 | container:Node | document.body      | 判別で使用する `<object>` の親Nodeを指定します |
 
 **options.callback** を指定すると、判別完了または判別失敗(タイムアウト)のタイミングで callback(**ready**:Boolean):void の形でコールバックします。
+
+判別は options.swf に指定した小さなswf(1kb) を実際に読み込む事で行います。
+ブラウザ側でブロックされた場合や、一定時間(options.timeout)が経過した場合は判別失敗となります。
+
 
 ```js
 window.onload = function() {
