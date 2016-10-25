@@ -16,7 +16,7 @@ window.onload = function() {
 
 ## flash.ready が true になる条件
 
-以下の条件を全て満たすと flash.ready は true になります
+以下の条件を全て満たすと flash.ready は true になります。
 
 - Flash がインストールされている
 - FlashReady.swf のパスが正しい
@@ -25,7 +25,7 @@ window.onload = function() {
 
 ## flash.ready が false になるパターン
 
-以下の条件の何れかに該当すると flash.ready は false になります
+以下の何れかの条件に該当すると flash.ready は false になります。
 
 - Flash がインストールされていない
 - FlashReady.swf のパスが間違っている
