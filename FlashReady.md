@@ -8,8 +8,8 @@ To invoke more easily, [it can also be placed in global.FlashReady](https://gith
 
 ## API
 
-[new FlashReady](#new-flashready) - インスタンスを生成します
-[FlashReady#ready](#flashreadyprototypeready) - Flash が利用可能なら true を返します
+- [new FlashReady](#new-flashready) - インスタンスを生成します
+- [FlashReady#ready](#flashreadyprototypeready) - Flash が利用可能なら true を返します
 
 ## new FlashReady
 
