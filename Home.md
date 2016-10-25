@@ -19,7 +19,9 @@ window.onload = function() {
 以下の条件を全て満たすと flash.ready は true になります
 
 - Flash がインストールされている
-- ブラウザにブロックされていない
+- FlashReady.swf のパスが正しい
+- FlashReady.swf の読み込みが速やかに行われた
+- ブラウザに FlashReady.swf の実行がブロックされなかった
 
 ## flash.ready が false になるパターン
 
