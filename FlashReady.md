@@ -42,6 +42,6 @@ window.onload = function() {
 
 ## FlashReady.prototype.ready
 
-Flash#ready:Boolean は、Flash が利用可能なら true を返します。
-デフォルト値は flase です。判別完了前は false を返します。
+FlashReady#ready:Boolean は、Flash が利用可能なら true を返します。
+デフォルト値は false です。判別完了前は false を返します。
 
