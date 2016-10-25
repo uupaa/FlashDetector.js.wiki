@@ -19,7 +19,7 @@ new FlashReady(**options**) は インスタンスを生成して返します。
 
 | options      | default value |                    |
 |--------------|---------------|--------------------|
-| id:String    | "external" + Date.now() | Flash のコンテナとなる `<object id="...">` を指定します |
+| id:String    | "external" + Date.now() | Flash のコンテナとなる Object の ID( `<object id="...">` ) を指定します |
 | swf:URLString | "./FlashReady.swf"  | 判別用の swf のパスを指定します |
 | timeout:Number | 1000               | 判別処理のタイムアウト時間を ms で指定します |
 | callback:Function | null            | 判別完了または判別失敗(タイムアウト)でコールバックする関数を指定します |
