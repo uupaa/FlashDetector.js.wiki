@@ -27,7 +27,7 @@ window.onload = function() {
 
 以下の何れかの条件に該当すると flash.enabled は false になります。
 
-- FlashPlayer がインストールされていない
+- FlashPlayer がインストールされていない。または無効化されている
 - FlashDetector.swf のパスが間違っている
 - FlashDetector.swf の読み込みに時間がかかってしまいタイムアウトした
 - ブラウザが FlashPlayer のバージョンが古いなどの理由でブロックした
