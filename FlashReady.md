@@ -27,7 +27,7 @@ new FlashDetector(**options**) は インスタンスを生成して返します
 
 **options.callback** を指定すると、判別完了または判別失敗(タイムアウト)のタイミングで callback(**enabled**:Boolean):void の形でコールバックします。**enabled** が true なら Flash を利用できます( [FlashDetector#enabled](#flashdetectorprototypeenabled) と同じ情報です )。
 
-判別は options.swf に指定した 1kb の [FlashDetector.swf](https://github.com/uupaa/FlashDetector.js/tree/master/as3/FlashDetector/bin) を実際に読み込む事で行います。
+判別は options.swf に指定した 1kb の [FlashDetector.swf](https://github.com/uupaa/FlashDetector.js/tree/master/swf/FlashDetector/bin) を実際に読み込む事で行います。
 ブラウザ側でブロックされた場合や、一定時間(options.timeout)が経過した場合は判別失敗となります。
 
 
